@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Clarity</string>
+    <string name="accessibility_service_label">Clarity App &amp; Browser Guard</string>
+    <string name="accessibility_service_description">Clarity checks which app is currently on screen and the address bar of supported browsers so it can pause distracting apps, enforce schedules, and filter blocked sites. All data stays on your device.</string>
+    <string name="widget_top3_description">Shows today\'s top 3 most-used apps and your time-won-back status.</string>
+    <string name="widget_loading">Tap to open Clarity</string>
+</resources>
